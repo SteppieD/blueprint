@@ -21,7 +21,7 @@
     "autoprefixer": "^10.4.21",
     "bull": "^4.16.5",
     "ioredis": "^5.6.1",
-    "next": "^15.3.5",
+    "next": "15.3.8",
     "pdf-parse": "^1.1.1",
     "postcss": "^8.5.6",
     "puppeteer-core": "^24.12.1",
